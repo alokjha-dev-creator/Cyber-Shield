@@ -5,8 +5,7 @@
 An interactive cybersecurity awareness website built solo for the Jetking Tech Fest, designed to teach people how to spot and avoid the most common online scams — in plain, simple language.
 
 🔎 Live Demo
-
-[Add your deployed link here once live, e.g. https://cyber-shield.vercel.app]
+https://cyber-shield-bice.vercel.app/
 
 📌 What It Covers
 
