@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Cyber Shield</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: #0a0e17;
+            background-image:
+                radial-gradient(circle at 20% 20%, rgba(0,240,255,0.06), transparent 40%),
+                radial-gradient(circle at 80% 60%, rgba(0,128,255,0.06), transparent 40%),
+                linear-gradient(rgba(0,240,255,0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,240,255,0.04) 1px, transparent 1px);
+            background-size: auto, auto, 40px 40px, 40px 40px;
+            color: #e0f7ff;
+            font-family: 'Courier New', monospace;
+            min-height: 100vh;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            border-bottom: 1px solid rgba(0,240,255,0.2);
+        }
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo-icon { font-size: 22px; filter: drop-shadow(0 0 6px rgba(0,240,255,0.7)); }
+        .logo-text { color: #00f0ff; text-shadow: 0 0 8px rgba(0,240,255,0.6); font-weight: bold; font-size: 20px; }
+        .navi { display: flex; gap: 20px; }
+        .navi button {
+            background: transparent; color: #00f0ff; border: 1px solid #00f0ff;
+            padding: 8px 20px; border-radius: 4px; cursor: pointer; font-family: inherit; transition: all 0.3s ease;
+        }
+        .navi button:hover { background-color: #00f0ff; color: #0a0e17; box-shadow: 0 0 15px rgba(0,240,255,0.7); }
+
+        main { max-width: 850px; margin: 0 auto; padding: 60px 20px; }
+        h1 { font-size: 34px; color: #fff; text-shadow: 0 0 12px rgba(0,240,255,0.5); margin-bottom: 30px; text-align: center; }
+        .about-block {
+            background-color: #0f1624; border: 1px solid rgba(0,240,255,0.25);
+            border-radius: 8px; padding: 24px; margin-bottom: 24px;
+            box-shadow: 0 0 15px rgba(0,240,255,0.08);
+        }
+        .about-block h2 { color: #00f0ff; font-size: 18px; margin-bottom: 12px; text-shadow: 0 0 6px rgba(0,240,255,0.4); }
+        .about-block p, .about-block li { color: #b8cbe0; line-height: 1.6; font-size: 14px; }
+        .about-block ul { padding-left: 20px; margin-top: 8px; }
+        .about-block li { margin-bottom: 6px; }
+        .stat-row { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 16px; }
+        .stat-box { flex: 1; min-width: 140px; text-align: center; padding: 12px; border: 1px solid rgba(255,0,60,0.3); border-radius: 6px; }
+        .stat-num { font-size: 22px; font-weight: bold; color: #ff003c; text-shadow: 0 0 8px rgba(255,0,60,0.5); }
+        .stat-label { font-size: 11px; color: #7a8fa6; margin-top: 4px; }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 26px; }
+            .stat-row { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="logo-icon">&#128737;</span>
+            <span class="logo-text">Cyber Shield</span>
+        </div>
+        <nav class="navi">
+            <a href="index.html"><button>Home</button></a>
+            <a href="help.html"><button>Help</button></a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>About Cyber Shield</h1>
+
+        <div class="about-block">
+            <h2>&#128272; Our Mission</h2>
+            <p>Cyber Shield is a student-built awareness initiative created for our tech fest to help everyday internet users — students, parents, and first-time smartphone owners — recognize and avoid the most common online scams targeting Indians today. We believe the best defense against fraud isn't a firewall — it's an informed mind.</p>
+        </div>
+
+        <div class="about-block">
+            <h2>&#9888; Why This Matters</h2>
+            <p>Cybercrime in India isn't slowing down — it's accelerating, and it's hitting ordinary people, not just corporations.</p>
+            <div class="stat-row">
+                <div class="stat-box">
+                    <div class="stat-num">28.15L</div>
+                    <div class="stat-label">cybercrime cases reported in 2025</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-num">₹22,495 Cr</div>
+                    <div class="stat-label">lost to cyber fraud in 2025</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-num">24%</div>
+                    <div class="stat-label">year-on-year rise in cases</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-block">
+            <h2>&#127919; What We Cover</h2>
+            <ul>
+                <li>Phishing — fake emails/links designed to steal credentials</li>
+                <li>OTP Fraud — social engineering to extract one-time passwords</li>
+                <li>Fake Job Offers — upfront-fee scams preying on job seekers</li>
+                <li>UPI Scams — fraudulent payment requests disguised as refunds</li>
+                <li>Social Media Hacking — account takeovers used to scam your contacts</li>
+            </ul>
+        </div>
+
+        <div class="about-block">
+            <h2>&#128101; Who Made This</h2>
+            <p>Built by a first-year Cloud Computing &amp; Cybersecurity student at Jetking Vashi, as a solo project for the college tech fest — combining classroom learning in networking, Linux, and security fundamentals with real-world awareness content.</p>
+        </div>
+    </main>
+</body>
+</html>

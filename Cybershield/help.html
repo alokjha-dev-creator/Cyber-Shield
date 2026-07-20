@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help | Cyber Shield</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: #0a0e17;
+            background-image:
+                radial-gradient(circle at 20% 20%, rgba(0,240,255,0.06), transparent 40%),
+                radial-gradient(circle at 80% 60%, rgba(0,128,255,0.06), transparent 40%),
+                linear-gradient(rgba(0,240,255,0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,240,255,0.04) 1px, transparent 1px);
+            background-size: auto, auto, 40px 40px, 40px 40px;
+            color: #e0f7ff;
+            font-family: 'Courier New', monospace;
+            min-height: 100vh;
+        }
+        header {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 40px; border-bottom: 1px solid rgba(0,240,255,0.2);
+        }
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo-icon { font-size: 22px; filter: drop-shadow(0 0 6px rgba(0,240,255,0.7)); }
+        .logo-text { color: #00f0ff; text-shadow: 0 0 8px rgba(0,240,255,0.6); font-weight: bold; font-size: 20px; }
+        .navi { display: flex; gap: 20px; }
+        .navi button {
+            background: transparent; color: #00f0ff; border: 1px solid #00f0ff;
+            padding: 8px 20px; border-radius: 4px; cursor: pointer; font-family: inherit; transition: all 0.3s ease;
+        }
+        .navi button:hover { background-color: #00f0ff; color: #0a0e17; box-shadow: 0 0 15px rgba(0,240,255,0.7); }
+
+        main { max-width: 850px; margin: 0 auto; padding: 60px 20px; }
+        h1 { font-size: 34px; color: #fff; text-shadow: 0 0 12px rgba(0,240,255,0.5); margin-bottom: 30px; text-align: center; }
+
+        .help-block {
+            background-color: #0f1624; border: 1px solid rgba(0,240,255,0.25);
+            border-radius: 8px; padding: 22px; margin-bottom: 20px;
+            box-shadow: 0 0 15px rgba(0,240,255,0.08);
+        }
+        .help-block h2 { color: #00f0ff; font-size: 17px; margin-bottom: 10px; }
+        .help-block p, .help-block li { color: #b8cbe0; line-height: 1.6; font-size: 14px; }
+        .help-block ul { padding-left: 20px; margin-top: 6px; }
+
+        .emergency-box {
+            background-color: rgba(255,0,60,0.08); border: 1px solid rgba(255,0,60,0.4);
+            border-radius: 8px; padding: 22px; margin-bottom: 20px;
+        }
+        .emergency-box h2 { color: #ff003c; font-size: 17px; margin-bottom: 10px; text-shadow: 0 0 6px rgba(255,0,60,0.4); }
+        .emergency-box p { color: #e0f7ff; font-size: 14px; line-height: 1.6; }
+        .emergency-box strong { color: #ff6b8a; }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 26px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="logo-icon">&#128737;</span>
+            <span class="logo-text">Cyber Shield</span>
+        </div>
+        <nav class="navi">
+            <a href="index.html"><button>Home</button></a>
+            <a href="about.html"><button>About</button></a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Need Help? Start Here</h1>
+
+        <div class="emergency-box">
+            <h2>&#128680; If You've Already Been Scammed</h2>
+            <p>Act fast — the first hour matters most for stopping a transaction or freezing an account.</p>
+            <p style="margin-top:10px;"><strong>Call 1930</strong> — India's National Cyber Crime Helpline (24x7)</p>
+            <p><strong>Report at cybercrime.gov.in</strong> — file a complaint online, keep screenshots ready</p>
+            <p>If money was transferred via UPI/bank, also call your bank's fraud helpline immediately to request a freeze.</p>
+        </div>
+
+        <div class="help-block">
+            <h2>How To Use This Site</h2>
+            <ul>
+                <li>Go to the Home page and browse the 5 scam categories</li>
+                <li>Click "Know More" on any card to read how that scam works and how to protect yourself</li>
+                <li>Use this page anytime you suspect something is off with a message, call, or link</li>
+            </ul>
+        </div>
+
+        <div class="help-block">
+            <h2>Quick Red Flags — Any Scam, Any Platform</h2>
+            <ul>
+                <li>Urgency or threats ("act now or your account will be blocked")</li>
+                <li>Requests for OTP, PIN, or password over call/message</li>
+                <li>Too-good-to-be-true offers (jobs, prizes, refunds)</li>
+                <li>Unknown links asking you to "verify" or "update" details</li>
+                <li>Pressure to keep it secret or not tell family/bank</li>
+            </ul>
+        </div>
+
+        <div class="help-block">
+            <h2>Still Unsure?</h2>
+            <p>When in doubt, don't click, don't share, don't pay. Verify directly through the official app, website, or by calling the organization back using a number you find independently — never the one given to you in the suspicious message.</p>
+        </div>
+    </main>
+</body>
+</html>

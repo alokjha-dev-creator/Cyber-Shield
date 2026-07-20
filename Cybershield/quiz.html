@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scam Shield — Quiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+<a href="index.html" class="back-link">← Back to Home</a>
+<div class="quiz-card">
+
+  <div class="quiz-header">
+    <h1 class="quiz-title">Are You Really Safe Online?</h1>
+    <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+    <p class="progress-text" id="progress-text">Question 1 of 15</p>
+  </div>
+
+  <div class="quiz-body" id="quiz-body">
+    <p class="scam-tag" id="scam-tag"></p>
+    <p class="question-text" id="question-text"></p>
+    <div class="options" id="options"></div>
+    <button class="next-btn" id="next-btn">Next →</button>
+  </div>
+
+  <div class="result" id="result">
+    <div class="score-text" id="score-text"></div>
+    <div class="score-pct" id="score-pct"></div>
+    <p class="score-message" id="score-message"></p>
+    <button class="restart-btn" id="restart-btn">Try Again</button>
+  </div>
+
+</div>
+
+<script src="quiz.js"></script>
+</body>
+</html>

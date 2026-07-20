@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Shield </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cards.css">
+    <style>
+    .reactor-wrap{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding: 60px 20px;
+    }
+
+    .reactor{
+      position: relative;
+      width: 280px;
+      height: 280px;
+    }
+
+    /* Layer 1: outer tick-mark ring */
+    .tick-ring{
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background:
+        repeating-conic-gradient(
+          from 0deg,
+          rgba(0,240,255,0.35) 0deg 2deg,
+          transparent 2deg 15deg
+        );
+      -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 14px), #000 calc(100% - 14px));
+              mask: radial-gradient(farthest-side, transparent calc(100% - 14px), #000 calc(100% - 14px));
+      animation: spin-cw 20s linear infinite;
+    }
+
+    /* Layer 2: dotted ring */
+    .dot-ring{
+      position: absolute;
+      inset: 22px;
+      border-radius: 50%;
+      background:
+        repeating-conic-gradient(
+          from 0deg,
+          rgba(0,128,255,0.5) 0deg 3deg,
+          transparent 3deg 9deg
+        );
+      -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 6px), #000 calc(100% - 6px));
+              mask: radial-gradient(farthest-side, transparent calc(100% - 6px), #000 calc(100% - 6px));
+      animation: spin-ccw 12s linear infinite;
+    }
+
+    /* Layer 3 & 4: two arc segments spinning opposite ways */
+    .arc{
+      position: absolute;
+      border-radius: 50%;
+      border: 4px solid transparent;
+    }
+    .arc-outer{
+      inset: 46px;
+      border-top-color: #00f0ff;
+      border-right-color: #00f0ff;
+      box-shadow: 0 0 8px rgba(0,240,255,0.6);
+      animation: spin-cw 4s linear infinite;
+    }
+    .arc-inner{
+      inset: 82px;
+      border-bottom-color: #0080ff;
+      border-left-color: #0080ff;
+      box-shadow: 0 0 8px rgba(0,128,255,0.6);
+      animation: spin-ccw 3s linear infinite;
+    }
+
+    /* Core glow */
+    .core{
+      position: absolute;
+      inset: 108px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #ffffff, #00f0ff 55%, transparent 100%);
+      box-shadow: 0 0 40px rgba(0,240,255,0.8), 0 0 80px rgba(0,240,255,0.4);
+      animation: pulse 2.5s ease-in-out infinite;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .core-icon{
+      width: 42%;
+      height: 42%;
+    }
+
+    @keyframes spin-cw{ from{ transform: rotate(0deg);} to{ transform: rotate(360deg);} }
+    @keyframes spin-ccw{ from{ transform: rotate(0deg);} to{ transform: rotate(-360deg);} }
+    @keyframes pulse{
+      0%, 100%{ transform: scale(1); opacity: 1; }
+      50%{ transform: scale(1.08); opacity: 0.85; }
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <div class="logo">
+                <img src="logo2.png" alt="Cyber Shield logo" style="height: 100px;">
+                <span class="logo-text">Cyber Shield</span>
+            </div>
+            <nav class="navi">
+                <a href="about.html"> <button>About</button></a>
+                <a href="help.html"> <button>Help</button></a>
+            </nav>
+        </div>
+    </header>
+
+    <section>
+        <h1>Are You Really Safe Online?</h1>
+        <p>Cyber threats are closer than you think. Learn how to stay protected with CyberShield.</p>
+
+        <section class="cards-container">
+
+            <div class="card">
+                <div>
+                    <span class="card-icon">🎣</span>
+                    <p class="card-tag">Scam 01</p>
+                    <h3 class="card-title">Phishing</h3>
+                    <p class="card-desc">Fake emails/links stealing your login or bank details.</p>
+                </div>
+                <a href="phishing.html"><button class="btn-know-more">Know More</button></a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <span class="card-icon">🔑</span>
+                    <p class="card-tag">Scam 02</p>
+                    <h3 class="card-title">OTP call </h3>
+                    <p class="card-desc">Scammers trick you into sharing your one-time password.</p>
+                </div>
+                <a href="otp.html"><button class="btn-know-more">Know More</button></a>
+            </div>
+
+            <div class="card">
+    <div>
+        <span class="card-icon">🎭</span>
+        <p class="card-tag">Scam 03</p>
+        <h3 class="card-title">Video Call Scam</h3>
+        <p class="card-desc">Deepfake AI clones a trusted person's face and voice to demand urgent money.</p>
+    </div>
+    <a href="video.html"><button class="btn-know-more">Know More</button></a>
+</div>
+
+            <div class="card">
+                <div>
+                    <span class="card-icon">💼</span>
+                    <p class="card-tag">Scam 04</p>
+                    <h3 class="card-title">Fake Job Offers</h3>
+                    <p class="card-desc">Too-good-to-be-true job offers asking for upfront fees.</p>
+                </div>
+                <a href="job.html"><button class="btn-know-more">Know More</button></a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <span class="card-icon">🔓</span>
+                    <p class="card-tag">Scam 05</p>
+                    <h3 class="card-title">Social Media Hacking</h3>
+                    <p class="card-desc">Fake login pages or hijacked accounts used to scam your contacts.</p>
+                </div>
+                <a href="social.html"><button class="btn-know-more">Know More</button></a>
+            </div>
+
+        </section>
+
+        <div class="reactor-wrap">
+            <div class="reactor">
+                <div class="tick-ring"></div>
+                <div class="dot-ring"></div>
+                <div class="arc arc-outer"></div>
+                <div class="arc arc-inner"></div>
+                <div class="core"></div>
+            </div>
+        </div>
+
+
+        <b class="last">Test your knowledge</b>
+        <a class="last" href="quiz.html"> quiz</a>
+    </section>
+</body>
+</html>

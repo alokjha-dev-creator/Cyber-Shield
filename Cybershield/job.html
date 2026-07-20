@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scam Shield — Fake Job Offers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="scam-detail.css">
+</head>
+<body>
+
+<div class="scam-card" data-scam="job">
+  <div class="scanline"></div>
+<a href="index.html" class="back-link">← Back to Home</a>
+
+  <div class="header">
+    <p class="eyebrow">Threat type</p>
+    <h1 class="title" id="title">Fake Job Offers</h1>
+  </div>
+
+  <div class="lang-toggle">
+    <button class="lang-btn active" data-lang="en">EN</button>
+    <button class="lang-btn" data-lang="hi">HI</button>
+    <button class="lang-btn" data-lang="mr">MR</button>
+  </div>
+
+  <div class="section explanation">
+    <p class="section-label">Simple explanation</p>
+    <p id="explanation-text"></p>
+  </div>
+
+  <div class="video-frame" id="video-slot">
+  <video src="job.mp4" controls style="width:100%; height:100%; border-radius:8px;"></video>
+</div>
+
+  <div class="split">
+    <div class="tips">
+      <p class="section-label tips-label">Tips</p>
+      <ul id="tips-list"></ul>
+    </div>
+    <div class="solution">
+      <p class="section-label solution-label">Solution</p>
+      <p id="solution-text"></p>
+      <span class="helpline">Call 1930 · cybercrime.gov.in</span>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
